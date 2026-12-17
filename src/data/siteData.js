@@ -29,17 +29,17 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: 'Isabella Villarroel',
+  shortName: 'My babygirl',
+  age: 16,
+  birthday: '25 December',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: 'A portrait of an angel',
 };
 
 export const sender = {
-  name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  name: 'Crissy',
+  signature: 'The Man Who Will Always Love you, Cristiano',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,16 +47,16 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
+  from: 'Crissy',
+  date: '25 · 12 · 2026',
   greeting: `My dearest ${person.name},`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    'I do not even know what my thought process was when making this but I just want you to know that I pour every piece of freetime I had lately into this',
+    'Thank you for being the best part of my day. You turn ordinary moments into stories I want to keep forever.',
+    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for. I love you forever',
   ],
-  closing: 'Always in your corner,',
-  signature: 'Rajib',
+  closing: 'Always loving you,',
+  signature: 'Cristiano',
   stamp,
 };
 
@@ -66,14 +66,14 @@ export const littleLetter = {
 
 export const bigLetter = {
   coverTo: `Dear ${person.name}`,
-  coverTitle: 'Happy Birthday!',
+  coverTitle: 'I Love You!',
   coverSubtitle: 'A purr-fect message just for you... 💌',
   heading: 'To You!',
   paragraphs: [
-    `Happy Birthday, ${person.name} ❤️`,
+    `You are my everything, ${person.name} ❤️`,
     'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    'On this day, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
+    'You’re not just another love to me… you’re the reason my life feels softer, brighter, and endlessly worth living. I love you',
   ],
   signature: sender.signature,
 };
@@ -83,7 +83,7 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
+  'I love you',
   'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
   'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
   'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
@@ -112,23 +112,23 @@ export const home = {
 export const memories = [
   {
     title: 'The first hello',
-    date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
+    date: 'That Doja Cat Note',
+    caption: 'A simple reply that quietly turned into the best part of my days.',
     image: person.photo,
     imageAlt: person.photoAlt,
     imageFit: 'cover',
   },
   {
     title: 'Late-night talks',
-    date: '2 a.m. club',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
+    date: 'Almost Every Night',
+    caption: 'Conversations that never felt long enough, always wanted more.',
     image: mewmew,
     imageAlt: 'A tiny cat holding a heart',
     imageFit: 'contain',
   },
   {
     title: 'You + me',
-    date: 'Our favourite equation',
+    date: 'My favourite equation',
     caption: 'Two little cats, one very big feeling. It has always been us.',
     image: '/stickers/cat-hugging.webp',
     imageAlt: 'Two kittens hugging',
@@ -152,7 +152,7 @@ export const memories = [
   },
   {
     title: 'Your main-character era',
-    date: `Turning ${person.age}`,
+    date: `Always`,
     caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
     image: '/stickers/cat-glasses.webp',
     imageAlt: 'A cat wearing glasses and a bow',
@@ -173,12 +173,12 @@ export const timeline = [
   {
     date: 'Soon after',
     title: 'The first real laugh',
-    text: 'The kind of laugh that makes you forget what you were worried about. I knew I wanted more of that sound.',
+    text: 'The kind of laugh that makes you forget what you were worried about. Right handed so you are always right.',
   },
   {
     date: 'Somewhere in between',
     title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, night became my favourite time zone.',
   },
   {
     date: 'A favourite chapter',
@@ -187,8 +187,8 @@ export const timeline = [
   },
   {
     date: person.birthday,
-    title: `Today — your ${person.age}th birthday`,
-    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
+    title: `Today — I say I love you so much`,
+    text: 'And here we are: The person who made all of these little moments add up to something beautiful.',
     highlight: true,
   },
 ];
@@ -225,7 +225,7 @@ export const reasons = [
 ];
 
 export const wishes = [
-  'A year full of soft mornings, good coffee, and zero skipped desserts.',
+  'Another year full of loving you and you alone',
   'The courage to chase the things that make your eyes light up.',
   'People who love you loudly, exactly as you are.',
   'A hundred tiny moments that make you feel ridiculously lucky.',

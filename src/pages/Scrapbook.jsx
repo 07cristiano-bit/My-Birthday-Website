@@ -75,11 +75,11 @@ const SECTIONS = {
   },
   wishJar: {
     kicker: '04 — Make a wish',
-    title: 'The birthday wish jar',
-    subtitle: 'Draw a wish, close your eyes, and let the universe do the rest.',
+    title: 'Little Box of Love',
+    subtitle: 'A little section of wishes, love and adoration for you.',
     button: 'Draw a wish',
     buttonAgain: 'Draw another wish',
-    ariaLabel: 'Draw a birthday wish',
+    ariaLabel: 'Draw your wish',
   },
   stickers: {
     kicker: '05 — The sticker wall',

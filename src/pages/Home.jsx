@@ -23,8 +23,8 @@ const TITLE_TIMING = {
 const DATE_TYPING_DELAY_MS = 12000 * HOME_SPEED
 const DATE_TYPING_INTERVAL_MS = 100 * HOME_SPEED
 const DECORATION_START_SECONDS = 15 * HOME_SPEED
-const HAPPY_LETTERS = ['H', 'a', 'p', 'p', 'y']
-const BIRTHDAY_LETTERS = ['B', 'i', 'r', 't', 'h', 'd', 'a', 'y']
+const HAPPY_LETTERS = ['A', 'l', 'w', 'a', 'y', 's']
+const BIRTHDAY_LETTERS = ['L', 'o', 'v', 'i', 'n', 'g']
 
 const DateHeart = () => (
   <svg
@@ -175,7 +175,7 @@ const Home = () => {
 
             <div className="cricle">
               <div className="text__cricle">
-                {['h', 'a', 'p', 'p', 'y', '-', 'b', 'i', 'r', 't', 'h', 'd', 'a', 'y', '-'].map(
+                {['y', 'o', 'u', 'r', 'e', '-', 'p', 'e', 'r', 'f', 'e', 'c', 't', 'o', '-'].map(
                   (char, index) => (
                     <span key={index} style={{ '--i': index + 1 }}>
                       {char}
